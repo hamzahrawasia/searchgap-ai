@@ -1,0 +1,49 @@
+{
+  "keyword": "plumber",
+  "target_name": "Joe's Emergency Plumbing",
+  "summary": "Joe's Emergency Plumbing holds a consistent #2 rank across all nine grid cells for 'plumber' in Midtown Manhattan — strong local-pack presence, but Ace Plumbing & Heating dominates every cell at #1. Ace also leads on reviews (312 vs 189), rating (4.8 vs 4.5), and profile completeness (website, 24/7 hours, extra HVAC category).",
+  "gaps_identified": [
+    "Ace Plumbing outranks Joe in all 9 grid cells (avg rank 1.0 vs Joe's 2.0)",
+    "Review volume gap: Ace has 312 reviews vs Joe's 189; mock velocity 18.5/mo vs 8.0/mo",
+    "Rating gap: Ace 4.8 vs Joe 4.5",
+    "Joe's GBP lacks a website URL; Ace and Quick Fix both have websites",
+    "Ace lists HVAC contractor as an additional category"
+  ],
+  "action_plan": [
+    {
+      "priority": "high",
+      "category": "local_visibility",
+      "title": "Close the #1 rank gap against Ace Plumbing",
+      "description": "Launch a focused local SEO campaign to move from consistent #2 to #1 in the Midtown grid — prioritize Google Business Profile relevance signals, localized landing content, and citation consistency for the keyword 'plumber'.",
+      "rationale": "Joe ranks #2 in all 9 grid cells (ARP 2.0) while Ace Plumbing appears at avg rank 1.0 in every cell. Closing this one-position gap is the highest-impact visibility win."
+    },
+    {
+      "priority": "high",
+      "category": "reviews",
+      "title": "Accelerate review acquisition to match Ace",
+      "description": "Implement a post-job review request workflow (SMS/email) targeting 10+ new Google reviews per month.",
+      "rationale": "Ace has 312 reviews vs Joe's 189. Mock review velocity shows Ace gaining ~18.5 reviews/month vs Joe's ~8.0/month — review volume strongly correlates with local pack dominance."
+    },
+    {
+      "priority": "medium",
+      "category": "gbp_profile",
+      "title": "Add a website URL to your Google Business Profile",
+      "description": "Publish a mobile-friendly website (or add your existing URL) to the GBP listing and ensure NAP matches exactly.",
+      "rationale": "Joe's profile has no website. Competitors Ace Plumbing and Quick Fix Plumbing NYC both list websites — a common completeness signal for Maps ranking."
+    },
+    {
+      "priority": "medium",
+      "category": "categories",
+      "title": "Evaluate adding HVAC-related categories if services apply",
+      "description": "If Joe's offers heating or HVAC services, add the appropriate secondary categories in GBP to compete with Ace's 'HVAC contractor' listing.",
+      "rationale": "Ace Plumbing & Heating lists both Plumber and HVAC contractor categories, potentially capturing broader intent for the same keyword area."
+    },
+    {
+      "priority": "low",
+      "category": "hours",
+      "title": "Highlight 24/7 emergency availability in hours and description",
+      "description": "Ensure GBP hours and business description emphasize emergency/24-hour service if offered, matching Ace's 'Open 24 hours' presentation.",
+      "rationale": "Ace shows Open 24 hours in weekday hours while Joe's hours data is limited — emergency plumbing searchers often filter by availability."
+    }
+  ]
+}

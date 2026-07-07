@@ -1,0 +1,65 @@
+{
+  "profiles": [
+    {
+      "place_id": "ChIJace_plumbing",
+      "name": "Ace Plumbing & Heating",
+      "rating": 4.8,
+      "review_count": 312,
+      "primary_category": "Plumber",
+      "categories": ["Plumber", "HVAC contractor"],
+      "address": "350 5th Ave, New York, NY 10118",
+      "website": "https://example.com/ace-plumbing",
+      "phone": "+1-212-555-0101",
+      "google_maps_uri": "https://maps.google.com/?cid=ace",
+      "is_open_now": true,
+      "weekday_hours": [
+        "Monday: Open 24 hours",
+        "Tuesday: Open 24 hours"
+      ],
+      "review_velocity_per_month": 18.5
+    },
+    {
+      "place_id": "ChIJmetro_plumbing",
+      "name": "Metro Pipe Masters",
+      "rating": 4.6,
+      "review_count": 97,
+      "primary_category": "Plumber",
+      "categories": ["Plumber"],
+      "address": "1271 6th Ave, New York, NY 10020",
+      "is_open_now": false,
+      "weekday_hours": [
+        "Monday: 7:00 AM – 7:00 PM"
+      ],
+      "review_velocity_per_month": 6.2
+    },
+    {
+      "place_id": "ChIJquick_plumbing",
+      "name": "Quick Fix Plumbing NYC",
+      "rating": 4.2,
+      "review_count": 54,
+      "primary_category": "Plumber",
+      "categories": ["Plumber", "Drainage service"],
+      "address": "11 W 53rd St, New York, NY 10019",
+      "website": "https://example.com/quick-fix",
+      "phone": "+1-212-555-0103",
+      "review_velocity_per_month": 3.1
+    },
+    {
+      "place_id": "ChIJjoes_plumbing",
+      "name": "Joe's Emergency Plumbing",
+      "rating": 4.5,
+      "review_count": 189,
+      "primary_category": "Plumber",
+      "categories": ["Plumber"],
+      "address": "200 W 45th St, New York, NY 10036",
+      "phone": "+1-212-555-0102",
+      "google_maps_uri": "https://maps.google.com/?cid=joes",
+      "is_open_now": true,
+      "weekday_hours": [
+        "Monday: 8:00 AM – 6:00 PM",
+        "Tuesday: 8:00 AM – 6:00 PM"
+      ],
+      "review_velocity_per_month": 8.0
+    }
+  ]
+}

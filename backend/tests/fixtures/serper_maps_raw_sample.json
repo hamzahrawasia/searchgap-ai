@@ -1,0 +1,40 @@
+{
+  "places": [
+    {
+      "position": 1,
+      "title": "Astoria Plumbers",
+      "address": "30-96 32nd St, Long Island City, NY 11102",
+      "latitude": 40.764249799999995,
+      "longitude": -73.9226343,
+      "rating": 4.7,
+      "ratingCount": 69,
+      "type": "Plumber",
+      "types": [
+        "Plumber"
+      ],
+      "website": "http://astoriaplumbers.nyc/",
+      "phoneNumber": "(646) 919-1074",
+      "openingHours": {
+        "Monday": "Open 24 hours",
+        "Tuesday": "Open 24 hours",
+        "Wednesday": "Open 24 hours",
+        "Thursday": "Open 24 hours",
+        "Friday": "Open 24 hours",
+        "Saturday": "Open 24 hours",
+        "Sunday": "Open 24 hours"
+      },
+      "thumbnailUrl": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAFaVLZnKQqTtneySMfRER1eSja9ms9gPGNeHrmz0ph6VbtWjaRasQrgF1Z1Ec2Rayawoss44kDLKwDBNeQB937ZV994n-dbWWd6UHBbIzha9Fj2buUWG0meQnV6rptXw_dBQxd-lg",
+      "cid": "8197737472900353591",
+      "fid": "0x89c25f36c9fe4c51:0x71c436cc52224e37",
+      "placeId": "ChIJUUz-yTZfwokRN04iUsw2xHE"
+    }
+  ],
+  "searchParameters": {
+    "q": "plumber",
+    "type": "maps",
+    "num": 10,
+    "page": 1,
+    "ll": "@40.7580,-73.9855,14z",
+    "engine": "google"
+  }
+}

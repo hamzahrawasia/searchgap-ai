@@ -1,0 +1,83 @@
+{
+  "pages": {
+    "https://taskflow.example.com": {
+      "url": "https://taskflow.example.com",
+      "title": "TaskFlow - Project management for startups",
+      "headings": [
+        "Project management that stays out of your way",
+        "Kanban boards and task lists",
+        "Pricing"
+      ],
+      "paragraphs": [
+        "TaskFlow helps startup teams ship faster with simple boards and deadlines.",
+        "Invite your team in minutes and start tracking work today."
+      ],
+      "word_count": 42,
+      "error": null
+    },
+    "https://asana.com": {
+      "url": "https://asana.com",
+      "title": "Asana - Work management platform",
+      "headings": [
+        "Work management for modern teams",
+        "Goals and OKRs",
+        "Enterprise security and SSO",
+        "Automations and integrations",
+        "Customer stories"
+      ],
+      "paragraphs": [
+        "Connect your team's work to company-wide goals.",
+        "Automate routine tasks and integrate with 200+ tools.",
+        "SOC 2 Type II certified with SAML SSO for enterprise."
+      ],
+      "word_count": 58,
+      "error": null
+    },
+    "https://monday.com": {
+      "url": "https://monday.com",
+      "title": "monday.com Work OS",
+      "headings": [
+        "A platform built for a new way of working",
+        "Workflow automation",
+        "Resource management",
+        "AI-powered insights"
+      ],
+      "paragraphs": [
+        "Build custom workflows for any team.",
+        "Get visibility into capacity and timelines across projects."
+      ],
+      "word_count": 45,
+      "error": null
+    },
+    "https://trello.com": {
+      "url": "https://trello.com",
+      "title": "Trello",
+      "headings": [
+        "Trello boards",
+        "Power-Ups",
+        "Templates for every team"
+      ],
+      "paragraphs": [
+        "Trello brings all your tasks, teammates, and tools together.",
+        "Use Butler automation to reduce busywork."
+      ],
+      "word_count": 35,
+      "error": null
+    },
+    "https://clickup.com": {
+      "url": "https://clickup.com",
+      "title": "ClickUp",
+      "headings": [
+        "One app to replace them all",
+        "Docs, goals, and chat",
+        "Time tracking"
+      ],
+      "paragraphs": [
+        "ClickUp combines docs, tasks, chat, and goals in one place.",
+        "Track time and report on productivity across teams."
+      ],
+      "word_count": 38,
+      "error": null
+    }
+  }
+}

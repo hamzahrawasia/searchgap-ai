@@ -1,0 +1,89 @@
+# Project Context: SearchGap AI (Dual-Engine SEO & GEO Analyzer)
+
+## 1. Executive Summary
+
+SearchGap AI is a unified B2B Micro-SaaS application designed to automate search optimization and Generative Engine Optimization (GEO). It provides two distinct audit pipelines within a single platform:
+
+1. **Local Mode (Physical Storefronts):** Uses geospatial spoofing (via SerpApi) to generate a virtual $3 \times 3$ coordinate grid around a business, visualizing their Google Maps ranking drop-off, and running an AI gap analysis against the top local competitors.
+2. **Digital Mode (Online/SaaS Businesses):** Analyzes global organic Google search and LLM recommendations (ChatGPT, Perplexity) by scraping top-ranking competitor pages and using an AI agent to identify missing semantic entities, topics, and structures.
+
+The end goal for both modes is to output a strictly formatted, actionable "To-Do" list for the user, rather than a dense data report.
+
+---
+
+## 2. Technical Stack
+
+* **AI Orchestration Engine:** Python 3.11+, LangGraph, LangChain core components.
+* **LLM Provider:** Google Gemini API (`gemini-2.5-pro` / `gemini-2.5-flash`) for multi-modal reasoning, large context text analysis, and strict JSON output formatting.
+* **Web Framework (API Backend):** FastAPI (Python) for native asynchronous compatibility with LangGraph.
+* **Frontend Web Interface:** React (TypeScript), Tailwind CSS, Vite.
+* **Geospatial UI:** `react-google-maps/api` or `Leaflet` (for Local Mode).
+* **Database:** PostgreSQL (Supabase or Neon) to store user profiles and historical audit JSONs.
+* **External APIs:**
+* **SerpApi:** For geospatial Google Maps scraping (Local Mode) and standard Google Search scraping (Digital Mode).
+* **Google Places API:** For local business metadata extraction.
+* **Firecrawl / BeautifulSoup:** For deep-crawling competitor landing pages to extract raw DOM text (Digital Mode).
+* **Perplexity / OpenAI APIs (Optional):** For querying LLM "Share of Voice" visibility.
+
+
+
+---
+
+## 3. Core System Architecture (LangGraph)
+
+The backend operates as a central LangGraph state machine. The graph features a **Router Node** at the beginning that evaluates the user's input and directs the flow down either the Local path or the Digital path.
+
+### The Explicit State Schema
+
+```python
+from typing import TypedDict, List, Optional, Dict, Any, Literal
+
+class AuditState(TypedDict):
+    # Common Global Inputs
+    audit_mode: Literal["local_physical", "digital_online"]
+    business_name_or_url: str
+    target_keyword: str
+    
+    # Local Mode Variables
+    central_coords: Optional[Dict[str, float]]       # {"lat": float, "lng": float}
+    grid_rankings: Optional[List[Dict[str, Any]]]    # Geospatial ranks
+    local_competitor_data: Optional[Dict[str, Any]]  # Google Places profiles
+    
+    # Digital Mode Variables
+    top_10_urls: Optional[List[str]]                 # Standard SERP competitors
+    scraped_content_dump: Optional[str]              # Raw text from Firecrawl
+    master_topic_model: Optional[Dict[str, Any]]     # Gemini's semantic baseline
+    
+    # Common Global Output
+    final_action_plan: Optional[List[Dict[str, Any]]] # Strictly typed JSON recommendations
+
+```
+
+### The Node Topology
+
+1. **Ingestion & Router Node:** Accepts the frontend payload. Sets `audit_mode`.
+* *If `local_physical*` $\rightarrow$ Routes to Grid Scraper.
+* *If `digital_online*` $\rightarrow$ Routes to SERP Scraper.
+
+
+2. **Local Pipeline (Physical Branch):**
+* **Grid Scraper Node:** Computes a coordinate offset array based on spatial geometry ($1\text{ km} \approx 0.009^{\circ}$). Executes SerpApi requests for each grid index.
+* **Competitor Profile Node:** Identifies the top 3 recurring local competitors and hits the Google Places API to extract metadata (categories, review velocity, rating).
+
+
+3. **Digital Pipeline (Online Branch):**
+* **SERP & GEO Scraper Node:** Hits Google Search for the top 10 organic URLs. Optionally pings Perplexity API to check if the target URL is recommended.
+* **Deep Crawler Node:** Uses Firecrawl to visit the top 10 competitor URLs and the target URL, stripping HTML to extract raw `<h>` and `<p>` text data.
+
+
+4. **Gap Synthesizer Node (Gemini):** A shared node. Evaluates the delta between the target business and the competitor baseline (either Places data or scraped DOM data).
+5. **Output Serializer Node:** Forces Gemini's raw evaluation into a strictly schema-validated JSON format utilizing Pydantic.
+
+---
+
+## 4. Coding Principles & Guidelines for Cursor
+
+* **Type Safety First:** Write explicit TypeScript interfaces for all React component props and API payloads. Use Python type hints and Pydantic models across all backend data paths.
+* **Strict JSON Enforcements:** Ensure all LLM prompts targeting Gemini utilize structured outputs (`response_mime_type="application/json"`). Do not allow conversational filler in raw backend node functions.
+* **Separation of Concerns:** Keep the data-scraping logic entirely abstracted from the LLM prompt templates and state mutations. Write scraper functions as independent, testable Python modules before importing them into LangGraph nodes.
+* **Frontend Routing:** The React UI should feature a prominent toggle or tab system on the dashboard allowing the user to select whether they are auditing a "Local Storefront" or an "Online Website," which dictates the payload sent to the FastAPI router.

@@ -1,0 +1,51 @@
+{
+  "keyword": "project management software",
+  "target_url": "https://taskflow.example.com",
+  "target_name": "TaskFlow",
+  "summary": "TaskFlow ranks #3 for 'project management software' but its landing page lacks enterprise signals that top competitors emphasize — SSO, automations, OKRs, and AI-powered insights. Asana and monday.com cover security, integrations, and workflow depth that TaskFlow does not mention.",
+  "serp_position": 3,
+  "gaps_identified": [
+    "No enterprise security or SSO messaging vs Asana's SAML SSO section",
+    "Missing workflow automation content that monday.com and ClickUp highlight",
+    "No goals/OKR framing vs Asana's goals section",
+    "No AI or insights positioning vs monday.com's AI-powered insights",
+    "Shorter content depth: 3 H2s vs 4-5 on top competitors"
+  ],
+  "action_plan": [
+    {
+      "priority": "high",
+      "category": "semantic_entities",
+      "title": "Add enterprise security and SSO section",
+      "description": "Publish an H2 section covering SAML SSO, SOC 2, and admin controls if you sell to mid-market teams.",
+      "rationale": "Asana's crawled page prominently features 'Enterprise security and SSO' and SOC 2 — absent from TaskFlow's three headings."
+    },
+    {
+      "priority": "high",
+      "category": "content_depth",
+      "title": "Expand landing page with automation and integrations",
+      "description": "Add sections on automations, Slack/GitHub integrations, and template library similar to top SERP competitors.",
+      "rationale": "monday.com and ClickUp both emphasize automations and integrations; TaskFlow only mentions boards and task lists."
+    },
+    {
+      "priority": "medium",
+      "category": "headings",
+      "title": "Introduce goals/OKR use case section",
+      "description": "Add an H2 on aligning team tasks to company goals to capture broader project-management intent.",
+      "rationale": "Asana leads with 'Goals and OKRs' — a semantic topic missing from TaskFlow's page."
+    },
+    {
+      "priority": "medium",
+      "category": "geo_visibility",
+      "title": "Add FAQ block for common PM software questions",
+      "description": "Include FAQ schema-friendly Q&A on pricing, team size, migrations, and security.",
+      "rationale": "Competitors use richer page structure; FAQs improve snippet eligibility and LLM citability for GEO."
+    },
+    {
+      "priority": "low",
+      "category": "technical_seo",
+      "title": "Strengthen title tag with primary keyword",
+      "description": "Update title to lead with 'Project Management Software' before brand name.",
+      "rationale": "Current title leads with brand; competitors include category terms that match the target keyword."
+    }
+  ]
+}

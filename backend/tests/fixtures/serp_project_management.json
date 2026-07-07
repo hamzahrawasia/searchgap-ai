@@ -1,0 +1,35 @@
+{
+  "keyword": "project management software",
+  "organic": [
+    {
+      "position": 1,
+      "title": "Asana - Work management platform",
+      "link": "https://asana.com",
+      "snippet": "Asana helps teams organize, track, and manage their work."
+    },
+    {
+      "position": 2,
+      "title": "Monday.com - Project management",
+      "link": "https://monday.com",
+      "snippet": "A platform to manage projects, workflows, and everyday work."
+    },
+    {
+      "position": 3,
+      "title": "TaskFlow - Simple PM for startups",
+      "link": "https://taskflow.example.com",
+      "snippet": "Lightweight project management for growing teams."
+    },
+    {
+      "position": 4,
+      "title": "Trello",
+      "link": "https://trello.com",
+      "snippet": "Organize anything with boards, lists, and cards."
+    },
+    {
+      "position": 5,
+      "title": "ClickUp",
+      "link": "https://clickup.com",
+      "snippet": "One app to replace them all."
+    }
+  ]
+}

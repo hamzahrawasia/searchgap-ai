@@ -1,0 +1,62 @@
+{
+  "listings": [
+    {
+      "rank": 1,
+      "title": "Ace Plumbing & Heating",
+      "place_id": "ChIJace_plumbing",
+      "rating": 4.8,
+      "review_count": 312,
+      "address": "350 5th Ave, New York, NY 10118",
+      "lat": 40.7484,
+      "lng": -73.9857,
+      "category": "Plumber",
+      "website": "https://example.com/ace-plumbing",
+      "phone": "+1-212-555-0101"
+    },
+    {
+      "rank": 2,
+      "title": "Joe's Emergency Plumbing",
+      "place_id": "ChIJjoes_plumbing",
+      "rating": 4.5,
+      "review_count": 189,
+      "address": "200 W 45th St, New York, NY 10036",
+      "lat": 40.7580,
+      "lng": -73.9855,
+      "category": "Plumber",
+      "phone": "+1-212-555-0102"
+    },
+    {
+      "rank": 3,
+      "title": "Metro Pipe Masters",
+      "place_id": "ChIJmetro_plumbing",
+      "rating": 4.6,
+      "review_count": 97,
+      "address": "1271 6th Ave, New York, NY 10020",
+      "lat": 40.7601,
+      "lng": -73.9790,
+      "category": "Plumber"
+    },
+    {
+      "rank": 4,
+      "title": "Quick Fix Plumbing NYC",
+      "place_id": "ChIJquick_plumbing",
+      "rating": 4.2,
+      "review_count": 54,
+      "address": "11 W 53rd St, New York, NY 10019",
+      "lat": 40.7614,
+      "lng": -73.9776,
+      "category": "Plumber"
+    },
+    {
+      "rank": 5,
+      "title": "Manhattan Drain Experts",
+      "place_id": "ChIJdrain_plumbing",
+      "rating": 4.4,
+      "review_count": 41,
+      "address": "1540 Broadway, New York, NY 10036",
+      "lat": 40.7568,
+      "lng": -73.9862,
+      "category": "Plumber"
+    }
+  ]
+}

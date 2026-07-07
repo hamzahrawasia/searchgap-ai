@@ -1,0 +1,32 @@
+{
+  "id": "ChIJUUz-yTZfwokRN04iUsw2xHE",
+  "displayName": {
+    "text": "Astoria Plumbers",
+    "languageCode": "en"
+  },
+  "rating": 4.7,
+  "userRatingCount": 69,
+  "primaryType": "plumber",
+  "primaryTypeDisplayName": {
+    "text": "Plumber",
+    "languageCode": "en"
+  },
+  "types": [
+    "plumber",
+    "point_of_interest",
+    "establishment"
+  ],
+  "formattedAddress": "31-09 30th Ave, Astoria, NY 11102, USA",
+  "websiteUri": "http://astoriaplumbers.nyc/",
+  "nationalPhoneNumber": "(646) 919-1074",
+  "googleMapsUri": "https://maps.google.com/?cid=123456789",
+  "regularOpeningHours": {
+    "weekdayDescriptions": [
+      "Monday: Open 24 hours",
+      "Tuesday: Open 24 hours"
+    ]
+  },
+  "currentOpeningHours": {
+    "openNow": true
+  }
+}
